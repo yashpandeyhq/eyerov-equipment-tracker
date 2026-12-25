@@ -18,3 +18,6 @@ Please make sure that Docker Desktop is running, then run:
 git clone https://github.com/yashpandeyhq/eyerov-equipment-tracker.git
 cd eyerov-equipment-tracker
 docker compose up --build
+
+## Demo Video
+[Watch the walkthrough here](https://www.loom.com/share/ae77d675d37f45568cacca3421d37b6b)
